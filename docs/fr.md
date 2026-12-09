@@ -105,3 +105,5 @@ pour ces lectures.
 - Pas de minuteurs, de choix du mode, de GPS ni de MQTT dans cette version.
 - Jamais testé avec un vrai appareil : les champs viennent de la bibliothèque
   aiorobonect et de l'intégration Robonect de Home Assistant.
+
+Robonect et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec le titulaire de Robonect ni approuvée par lui.

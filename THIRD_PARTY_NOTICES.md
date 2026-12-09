@@ -42,3 +42,5 @@ those projects read; their values are made up.
 Robonect, Husqvarna, Automower, Gardena, Flymo and McCulloch are trademarks
 of their owners. This project is not affiliated with, endorsed by or
 supported by any of them.
+
+Robonect and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Robonect.

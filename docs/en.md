@@ -101,3 +101,5 @@ does not wake a sleeping module, is sent for these reads.
 - No timers, mode choice, GPS nor MQTT in this version.
 - Never tested with a real device: the fields come from the aiorobonect
   library and the Robonect integration for Home Assistant.
+
+Robonect and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by the owner of Robonect.

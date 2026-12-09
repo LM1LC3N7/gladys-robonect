@@ -155,3 +155,4 @@ up to date at the end of every milestone.
   humidity %. The Wi-Fi signal (dBm) is an `unknown` sensor, its unit in its
   name.
 - **No scene trigger, no widget, no energy** in v1.
+- Logo (2026-12-09): official, 68x68 header logo of robonect24.de (robonect.de redirects there; image.jimcdn.com/.../idd124def23647d85/image.png, 'Robonect® Shop by F.Harder'); impressum/legal pages read, no brand rules; the Impressum names Fabian Harder as provider but does not say who holds the Robonect mark, so fallback 'their respective owner'. Existing multi-brand sentence of THIRD_PARTY_NOTICES kept.
